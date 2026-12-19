@@ -57,5 +57,13 @@ export const pyqPapers = [
   session: 'November 2026',
   date: '2026-11',
   file: '/pyq/BTHU-103-18_English_Guess_Papers_for_Nov_2026_End_Sem_Exams.pdf',
+},
+  {
+  id: 'dec-2026',
+  subject: 'English (AECC) — BTHU103-18',
+  session: 'December 2026',
+  date: '2026-12-19',
+  file: '/pyq/english-dec-2026.pdf',
 }
+  
 ]
